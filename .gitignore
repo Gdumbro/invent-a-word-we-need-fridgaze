@@ -1,0 +1,11 @@
+# Python bytecode and caches — never part of the entry.
+__pycache__/
+*.py[cod]
+
+# Local run outputs and scratch files.
+output/
+*.log
+
+# Editor and OS leftovers.
+.DS_Store
+.vscode/
